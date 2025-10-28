@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History-view</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="side-bar">
+        <div class="logo">Dorm Maintenance Reporter</div>
+        <ul class="menu">
+            <li onclick="navigate('home')">🏠 Home</li>
+            <li onclick="navigate('report')">📝 Report</li>
+            <li onclick="navigate('request')">📩 Dorm Request</li>
+            <li class="active" onclick="navigate('history')">📚 History</li>
+        </ul>
+    </div>
+    <div class="main-page">
+        <h1>History</h1>
+        <div id="historyContainer">
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

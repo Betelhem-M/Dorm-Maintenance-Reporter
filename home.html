@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dorm Maintenance Reporter - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="side-bar">
+        <div class="logo">Dorm Maintenance Reporter</div>
+        <ul class="menu">
+            <li class="active" onclick="navigate('home')">🏠 Home</li>
+            <li onclick="navigate('report')">📝 Report</li>
+            <li onclick="navigate('request')">📩 Dorm Request</li>
+            <li onclick="navigate('history')">📚 History</li>
+        </ul>
+    </div>
+    <div class="main-page">
+        <h1>Wecome To Dorm Maintenace Reporter !! </h1>
+        <div class="cards-container">
+            <div class="card">
+                <h3>Report Issue</h3>
+                <p>Quikcly submit a maintenance report</p>
+                <button onclick="navigate('report')">Report Now</button>
+            </div>
+            <div class="card">
+                <h3>Dorm Request</h3>
+                <p>Submit dorm-replacement requests</p>
+                <button onclick="navigate('request')">Request Now</button>
+            </div>
+            <div class="card">
+                <h3>History</h3>
+                <p>Check previous reports & requests</p>
+                <button onclick="navigate('history')">View history</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
